@@ -1,0 +1,5 @@
+model,MAE_mm,R2
+"Settings + time, ridge",0.1256,0.4559
+"Settings + time, boosted trees",0.0825,0.7651
+"Settings + time + sensor features, boosted trees",0.1177,0.5043
+"Settings + time + sensor change vs new tool, boosted trees",0.1136,0.6376

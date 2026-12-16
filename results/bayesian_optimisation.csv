@@ -1,0 +1,3 @@
+material,best_tested_setting,best_tested_metal_removed_cm3,gp_predicted_best_setting,gp_predicted_metal_removed_cm3,gp_95pct_range_cm3,next_experiment_by_EI,expected_improvement_log
+cast iron,"DOC 1.5 mm, feed 0.5 mm/rev",1400.6,"DOC 1.50 mm, feed 0.500 mm/rev",1225.0,969-1549,"DOC 1.50 mm, feed 0.440 mm/rev",0.02
+steel,"DOC 1.5 mm, feed 0.5 mm/rev",296.0,"DOC 1.50 mm, feed 0.500 mm/rev",200.0,124-324,"DOC 1.50 mm, feed 0.500 mm/rev",0.006

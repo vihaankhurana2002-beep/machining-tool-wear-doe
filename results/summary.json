@@ -1,0 +1,104 @@
+{
+  "cases_used": 15,
+  "runs_with_VB": 145,
+  "tool_life_min_by_case": {
+    "1": 29.3,
+    "2": 43.8,
+    "3": 59.4,
+    "4": 20.5,
+    "5": 6.2,
+    "7": 14.2,
+    "8": 6.0,
+    "9": 23.6,
+    "10": 23.7,
+    "11": 55.8,
+    "12": 40.5,
+    "13": 15.3,
+    "14": 10.6,
+    "15": 6.7,
+    "16": 4.1
+  },
+  "doe_R2": 0.972,
+  "doe_effects": {
+    "C_steel": {
+      "effect_log": -1.472,
+      "p_value": 0.0,
+      "life_multiplier_low_to_high": 0.23
+    },
+    "A_doc": {
+      "effect_log": -0.675,
+      "p_value": 0.0,
+      "life_multiplier_low_to_high": 0.509
+    },
+    "B_feed": {
+      "effect_log": -0.252,
+      "p_value": 0.038,
+      "life_multiplier_low_to_high": 0.777
+    },
+    "A_doc:B_feed": {
+      "effect_log": 0.211,
+      "p_value": 0.07,
+      "life_multiplier_low_to_high": 1.235
+    },
+    "B_feed:C_steel": {
+      "effect_log": -0.185,
+      "p_value": 0.105,
+      "life_multiplier_low_to_high": 0.831
+    },
+    "A_doc:C_steel": {
+      "effect_log": 0.04,
+      "p_value": 0.7,
+      "life_multiplier_low_to_high": 1.041
+    }
+  },
+  "surrogate_cv": [
+    {
+      "model": "Settings + time, ridge",
+      "MAE_mm": 0.1256,
+      "R2": 0.4559
+    },
+    {
+      "model": "Settings + time, boosted trees",
+      "MAE_mm": 0.0825,
+      "R2": 0.7651
+    },
+    {
+      "model": "Settings + time + sensor features, boosted trees",
+      "MAE_mm": 0.1177,
+      "R2": 0.5043
+    },
+    {
+      "model": "Settings + time + sensor change vs new tool, boosted trees",
+      "MAE_mm": 0.1136,
+      "R2": 0.6376
+    }
+  ],
+  "surrogate_top_features": {
+    "time": 0.513,
+    "material": 0.42,
+    "DOC": 0.05,
+    "feed": 0.017
+  },
+  "bayesian_optimisation": [
+    {
+      "material": "cast iron",
+      "best_tested_setting": "DOC 1.5 mm, feed 0.5 mm/rev",
+      "best_tested_metal_removed_cm3": 1400.6,
+      "gp_predicted_best_setting": "DOC 1.50 mm, feed 0.500 mm/rev",
+      "gp_predicted_metal_removed_cm3": 1225.0,
+      "gp_95pct_range_cm3": "969-1549",
+      "next_experiment_by_EI": "DOC 1.50 mm, feed 0.440 mm/rev",
+      "expected_improvement_log": 0.02
+    },
+    {
+      "material": "steel",
+      "best_tested_setting": "DOC 1.5 mm, feed 0.5 mm/rev",
+      "best_tested_metal_removed_cm3": 296.0,
+      "gp_predicted_best_setting": "DOC 1.50 mm, feed 0.500 mm/rev",
+      "gp_predicted_metal_removed_cm3": 200.0,
+      "gp_95pct_range_cm3": "124-324",
+      "next_experiment_by_EI": "DOC 1.50 mm, feed 0.500 mm/rev",
+      "expected_improvement_log": 0.006
+    }
+  ]
+}
